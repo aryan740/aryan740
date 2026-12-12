@@ -1,0 +1,60 @@
+<svg width="840" height="190" viewBox="0 0 840 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aryan Goyat - Frontend and Full-Stack Developer">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; }
+    .grid { stroke: #21262d; stroke-width: 1; }
+    .title { font: 700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .subtitle { font: 500 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .badge-bg { fill: #161b22; stroke: #30363d; }
+    .badge-text { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .tag-bg { fill: #161b22; stroke: #30363d; }
+    .tag-text { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #79c0ff; }
+    .cursor { animation: blink 1.1s step-end infinite; fill: #58a6ff; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; fill: #3fb950; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; r: 4; } 50% { opacity: 0.45; r: 5.5; } }
+  </style>
+
+  <!-- Outer Card -->
+  <rect class="bg" x="1" y="1" width="838" height="188" rx="12" stroke-width="1" />
+
+  <!-- Subtle Right-Side Architectural Grid -->
+  <g opacity="0.55">
+    <line class="grid" x1="600" y1="1" x2="600" y2="189" />
+    <line class="grid" x1="660" y1="1" x2="660" y2="189" />
+    <line class="grid" x1="720" y1="1" x2="720" y2="189" />
+    <line class="grid" x1="780" y1="1" x2="780" y2="189" />
+    <line class="grid" x1="560" y1="48" x2="839" y2="48" />
+    <line class="grid" x1="560" y1="96" x2="839" y2="96" />
+    <line class="grid" x1="560" y1="144" x2="839" y2="144" />
+  </g>
+
+  <!-- Status Pill -->
+  <rect class="badge-bg" x="32" y="26" width="290" height="26" rx="13" stroke-width="1" />
+  <circle class="pulse" cx="48" cy="39" r="4" />
+  <text class="badge-text" x="62" y="43">Open to Software &amp; Frontend Roles</text>
+
+  <!-- Name & Terminal Cursor -->
+  <text class="title" x="32" y="92">Aryan Goyat</text>
+  <rect class="cursor" x="206" y="70" width="3" height="25" rx="1.5" />
+
+  <!-- Bio Line -->
+  <text class="subtitle" x="32" y="118">B.Tech CSE @ SRMIST, Delhi NCR · Building React &amp; Full-Stack Web Apps</text>
+
+  <!-- Stack Pills -->
+  <g transform="translate(32, 138)">
+    <rect class="tag-bg" x="0" y="0" width="66" height="24" rx="6" stroke-width="1" />
+    <text class="tag-text" x="14" y="16">React</text>
+
+    <rect class="tag-bg" x="76" y="0" width="94" height="24" rx="6" stroke-width="1" />
+    <text class="tag-text" x="88" y="16">Supabase</text>
+
+    <rect class="tag-bg" x="180" y="0" width="102" height="24" rx="6" stroke-width="1" />
+    <text class="tag-text" x="192" y="16">JavaScript</text>
+
+    <rect class="tag-bg" x="292" y="0" width="114" height="24" rx="6" stroke-width="1" />
+    <text class="tag-text" x="304" y="16">Tailwind CSS</text>
+
+    <rect class="tag-bg" x="416" y="0" width="54" height="24" rx="6" stroke-width="1" />
+    <text class="tag-text" x="430" y="16">C++</text>
+  </g>
+</svg>

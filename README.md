@@ -1,18 +1,88 @@
-# 💫 About Me:
-🔭 I’m currently working on building scalable web applications using the MERN Stack.<br><br>🌱 I’m currently learning Data Structures & Algorithms in C++.<br><br>👨‍💻 I’m looking to collaborate on Open Source React Projects.<br><br>🎓 I am a Pre-final year student at SRMIST, Delhi NCR, with a strong academic record.<br><br>⚡ I treat coding like a marathon—Consistency > Intensity.
+<div align="center">
+  <img src="./assets/header.svg" alt="Aryan Goyat - Frontend and Full-Stack Developer" width="100%" />
+</div>
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aryan-goyat-35b985286/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aryangoyat2004@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aryan740&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aryan740&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aryan740&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p align="center">
+  <a href="https://aryan740.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aryan-goyat-35b985286/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aryangoyat2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=aryan740&style=flat-square&color=2563eb&label=Profile%20Views" alt="Profile Views" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=aryan740&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Featured Projects *(click any project to expand architecture & preview)*
+
+<details open>
+  <summary><strong>1. Synapse</strong> — Real-time Team Kanban Board (<code>React 19</code> · <code>Tailwind CSS</code> · <code>Supabase</code>) &nbsp;|&nbsp; <a href="https://aryan740.github.io/Kanban-Project/">Live App</a> · <a href="https://github.com/aryan740/Kanban-Project">Repo</a></summary>
+  <br />
+  <p>
+    Multi-tenant Kanban board for teams to manage tasks across 5 workflow columns with live updates via Supabase Realtime.
+  </p>
+  <ul>
+    <li>Supports drag-and-drop, touch drag, keyboard navigation (<code>ArrowLeft</code> / <code>ArrowRight</code>), and quick-move controls.</li>
+    <li>Includes invite links (<code>?join=&lt;org_id&gt;</code>), role permissions (<code>admin</code>, <code>manager</code>, <code>employee</code>), subtasks, comments, soft-delete trash recovery, and CSV/JSON timeline export.</li>
+  </ul>
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/aryan740/Kanban-Project/main/docs/board-demo.gif" alt="Synapse Kanban board demo" width="88%" />
+  </p>
+</details>
+
+<details>
+  <summary><strong>2. ShipOptima</strong> — Carrier &amp; SLA Breach Risk Optimizer (<code>React</code> · <code>Tailwind CSS</code> · <code>Vite</code>) &nbsp;|&nbsp; <a href="https://aryan740.github.io/ship-optima/">Live Demo</a> · <a href="https://github.com/aryan740/ship-optima">Repo</a></summary>
+  <br />
+  <ul>
+    <li>Logistics decision-support tool comparing upfront carrier freight fees against expected SLA breach penalties across transit corridors.</li>
+    <li>Built interactive scenario controls and visual cost-vs-risk comparisons for dispatch selection.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>3. Traffic Risk Predictor</strong> — Accident Severity ML Web App (<code>JavaScript</code> · <code>FastAPI</code> · <code>Scikit-Learn</code> · <code>Docker</code>) &nbsp;|&nbsp; <a href="https://aryan740.github.io/Traffic-Risk-AI/">Live Demo</a> · <a href="https://github.com/aryan740/Traffic-Risk-AI">Repo</a></summary>
+  <br />
+  <ul>
+    <li>Decoupled static frontend on GitHub Pages calling a containerized FastAPI inference API hosted on Hugging Face Spaces.</li>
+    <li>Trained a Random Forest Classifier on temporal, weather, and road infrastructure features using SMOTE for class balance.</li>
+  </ul>
+</details>
+
+---
+
+### Interactive Tech Stack
+
+<details>
+  <summary><strong>Click to expand skills &amp; tools</strong> — React · JavaScript · C++ · Tailwind CSS · Supabase · FastAPI</summary>
+  <br />
+
+| Area | Stack |
+| :--- | :--- |
+| **Frontend** | React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite |
+| **Backend & Data** | Supabase (Auth, PostgreSQL, Realtime), FastAPI, MySQL |
+| **Languages & CS** | C++ (Data Structures & Algorithms), Python, C |
+| **Tooling & Deploy** | Git, GitHub, GitHub Actions, Docker, Vercel, GitHub Pages |
+
+</details>
+
+---
+
+### Recent GitHub Activity *(auto-updated daily via GitHub Actions)*
+
+<!-- ACTIVITY:START -->
+- **Nov 28** — Forked [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
+- **Dec 12** — Updated [Kanban-Project](https://github.com/aryan740/Kanban-Project) (JavaScript)
+- **Sep 11** — Updated [ship-optima](https://github.com/aryan740/ship-optima) (JavaScript)
+- **Apr 9** — Updated [Traffic-Risk-AI](https://github.com/aryan740/Traffic-Risk-AI) (CSS)
+- **Feb 6** — Updated [Portfolio](https://github.com/aryan740/Portfolio) (HTML)
+<!-- ACTIVITY:END -->
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aryan740&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="aryan740 GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan740&layout=compact&theme=github_dark&hide_border=true" height="165" alt="aryan740 top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=aryan740&theme=github-dark-blue&hide_border=true" alt="aryan740 contribution streak" />
+</p>
