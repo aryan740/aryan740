@@ -68,11 +68,11 @@
 ### Recent GitHub Activity *(auto-updated daily via GitHub Actions)*
 
 <!-- ACTIVITY:START -->
+- **Dec 12** — Pushed 1 commit to [Kanban-Project](https://github.com/aryan740/Kanban-Project)
+- **Dec 12** — Pushed 1 commit to [Portfolio](https://github.com/aryan740/Portfolio)
 - **Nov 28** — Forked [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
-- **Dec 12** — Updated [Kanban-Project](https://github.com/aryan740/Kanban-Project) (JavaScript)
 - **Sep 11** — Updated [ship-optima](https://github.com/aryan740/ship-optima) (JavaScript)
 - **Apr 9** — Updated [Traffic-Risk-AI](https://github.com/aryan740/Traffic-Risk-AI) (CSS)
-- **Feb 6** — Updated [Portfolio](https://github.com/aryan740/Portfolio) (HTML)
 <!-- ACTIVITY:END -->
 
 ---
