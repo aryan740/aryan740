@@ -28,13 +28,20 @@
   </p>
 </details>
 
-<details>
-  <summary><strong>2. ShipOptima</strong> — Carrier &amp; SLA Breach Risk Optimizer (<code>React</code> · <code>Tailwind CSS</code> · <code>Vite</code>) &nbsp;|&nbsp; <a href="https://aryan740.github.io/ship-optima/">Live Demo</a> · <a href="https://github.com/aryan740/ship-optima">Repo</a></summary>
+<details open>
+  <summary><strong>2. ShipOptima</strong> — Dynamic Carrier &amp; SLA Breach Risk Optimizer (<code>React</code> · <code>d3-geo</code> · <code>Tailwind CSS</code> · <code>Vitest</code>) &nbsp;|&nbsp; <a href="https://aryan740.github.io/ship-optima/">Live Demo</a> · <a href="https://github.com/aryan740/ship-optima">Repo</a></summary>
   <br />
+  <p>
+    Decision-support freight workbench calibrated for Indian corridors departing the Delhi NCR hub, weighing upfront freight fees against hourly SLA breach penalties.
+  </p>
   <ul>
-    <li>Logistics decision-support tool comparing upfront carrier freight fees against expected SLA breach penalties across transit corridors.</li>
-    <li>Built interactive scenario controls and visual cost-vs-risk comparisons for dispatch selection.</li>
+    <li>Accurate <strong>36-state/UT India corridor map</strong> (<code>d3-geo</code> + TopoJSON) with animated flowing arcs, state hover labels, and click-to-inspect shipment breakdowns.</li>
+    <li>Interactive <strong>penalty breakeven curve</strong>, IATA volumetric billing, <strong>OSRM driving-distance routing</strong> with Haversine fallback, scenario presets, manual carrier overrides, and undoable deletes.</li>
+    <li>Modular architecture backed by <strong>10 Vitest unit tests</strong> and automated <strong>GitHub Actions CI</strong> on every push.</li>
   </ul>
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/aryan740/ship-optima/main/assets/shipoptima-demo.gif" alt="ShipOptima interactive India map and SLA breakeven demo" width="88%" />
+  </p>
 </details>
 
 <details>
@@ -56,10 +63,10 @@
 
 | Area | Stack |
 | :--- | :--- |
-| **Frontend** | React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite |
-| **Backend & Data** | Supabase (Auth, PostgreSQL, Realtime), FastAPI, MySQL |
-| **Languages & CS** | C++ (Data Structures & Algorithms), Python, C |
-| **Tooling & Deploy** | Git, GitHub, GitHub Actions, Docker, Vercel, GitHub Pages |
+| **Frontend** | React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite, d3-geo |
+| **Backend & Data** | Supabase (Auth, PostgreSQL, Realtime), FastAPI, SQLite, MySQL |
+| **Languages & CS** | C++ (Data Structures & Algorithms), Python, SQL, C |
+| **Tooling & Deploy** | Git, GitHub, GitHub Actions, Vitest, Docker, Vercel, GitHub Pages |
 
 </details>
 
@@ -72,7 +79,7 @@
 - **Dec 12** — Pushed 1 commit to [Kanban-Project](https://github.com/aryan740/Kanban-Project)
 - **Dec 12** — Pushed 1 commit to [Portfolio](https://github.com/aryan740/Portfolio)
 - **Nov 28** — Forked [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
-- **Sep 11** — Updated [ship-optima](https://github.com/aryan740/ship-optima) (JavaScript)
+- **Dec 25** — Updated [ship-optima](https://github.com/aryan740/ship-optima) (JavaScript)
 <!-- ACTIVITY:END -->
 
 ---
