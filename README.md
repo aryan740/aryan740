@@ -72,14 +72,15 @@
 
 ---
 
-### Recent GitHub Activity *(auto-updated daily via GitHub Actions)*
+### Recent GitHub Activity *(auto-updated every 2 hours via GitHub Actions)*
 
 <!-- ACTIVITY:START -->
-- **Dec 22** — Pushed 1 commit to [anikaag100/ITDesk-Pro](https://github.com/anikaag100/ITDesk-Pro)
-- **Dec 12** — Pushed 1 commit to [Kanban-Project](https://github.com/aryan740/Kanban-Project)
-- **Dec 12** — Pushed 1 commit to [Portfolio](https://github.com/aryan740/Portfolio)
-- **Nov 28** — Forked [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
-- **Dec 25** — Updated [ship-optima](https://github.com/aryan740/ship-optima) (JavaScript)
+- **Dec 25** — [ship-optima](https://github.com/aryan740/ship-optima): `docs: add animated demo GIF, preview image, and polish chart/map labels`
+- **Dec 22** — [anikaag100/ITDesk-Pro](https://github.com/anikaag100/ITDesk-Pro): Pushed 1 commit
+- **Dec 12** — [Portfolio](https://github.com/aryan740/Portfolio): `design: redesign portfolio with Warm Editorial theme, Newsreader typography…`
+- **Dec 12** — [Kanban-Project](https://github.com/aryan740/Kanban-Project): Pushed 1 commit
+- **Nov 28** — [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy): Forked repository
+- **Apr 9** — [Traffic-Risk-AI](https://github.com/aryan740/Traffic-Risk-AI): `Do some minor updates in UI`
 <!-- ACTIVITY:END -->
 
 ---

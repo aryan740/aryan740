@@ -2,7 +2,8 @@ name: Update Profile Activity
 
 on:
   schedule:
-    - cron: '0 6 * * *'
+    # Refresh every 2 hours so pushes show up promptly without manual runs.
+    - cron: '0 */2 * * *'
   workflow_dispatch:
 
 permissions:
