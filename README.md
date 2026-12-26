@@ -75,7 +75,7 @@
 ### Recent GitHub Activity *(auto-updated every 2 hours via GitHub Actions)*
 
 <!-- ACTIVITY:START -->
-- **Dec 25** — [ship-optima](https://github.com/aryan740/ship-optima): `docs: add animated demo GIF, preview image, and polish chart/map labels`
+- **Dec 25** — [ship-optima](https://github.com/aryan740/ship-optima): Pushed 1 commit
 - **Dec 22** — [anikaag100/ITDesk-Pro](https://github.com/anikaag100/ITDesk-Pro): Pushed 1 commit
 - **Dec 12** — [Portfolio](https://github.com/aryan740/Portfolio): `design: redesign portfolio with Warm Editorial theme, Newsreader typography…`
 - **Dec 12** — [Kanban-Project](https://github.com/aryan740/Kanban-Project): Pushed 1 commit
