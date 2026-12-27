@@ -44,13 +44,20 @@
   </p>
 </details>
 
-<details>
-  <summary><strong>3. Traffic Risk Predictor</strong> — Accident Severity ML Web App (<code>JavaScript</code> · <code>FastAPI</code> · <code>Scikit-Learn</code> · <code>Docker</code>) &nbsp;|&nbsp; <a href="https://aryan740.github.io/Traffic-Risk-AI/">Live Demo</a> · <a href="https://github.com/aryan740/Traffic-Risk-AI">Repo</a></summary>
+<details open>
+  <summary><strong>3. Traffic Risk Intelligence</strong> — ML Accident Severity &amp; Route Risk PWA (<code>JavaScript</code> · <code>Leaflet</code> · <code>FastAPI</code> · <code>Scikit-Learn</code> · <code>Docker</code>) &nbsp;|&nbsp; <a href="https://aryan740.github.io/Traffic-Risk-AI/">Live Demo</a> · <a href="https://github.com/aryan740/Traffic-Risk-AI">Repo</a></summary>
   <br />
+  <p>
+    Installable predictive traffic telemetry dashboard hosted on GitHub Pages calling a containerized FastAPI inference API on Hugging Face Spaces, enriched with real-time Open-Meteo weather data.
+  </p>
   <ul>
-    <li>Decoupled static frontend on GitHub Pages calling a containerized FastAPI inference API hosted on Hugging Face Spaces.</li>
-    <li>Trained a Random Forest Classifier on temporal, weather, and road infrastructure features using SMOTE for class balance.</li>
+    <li><strong>Live Weather Auto-Fill &amp; Route Risk Map:</strong> Search any city (or use GPS) via Open-Meteo and score 5 sampled waypoints along any Origin → Destination corridor on an interactive Leaflet map with dark-mode tile support.</li>
+    <li><strong>Deep Analytics &amp; Explainability:</strong> Animated SVG radial gauge, 24-hour risk curve, <strong>7×24 weekly risk heatmap</strong>, scenario comparison, CSV/JSON export, shareable URL links, tabbed <strong>Model Card</strong>, and live <code>/explain</code> support.</li>
+    <li><strong>ML &amp; Engineering:</strong> Random Forest Classifier trained with SMOTE across 92 features, strict Pydantic validation, reproducible <code>train_calibrated.py</code> probability-calibration pipeline, cold-start resilience, and offline app-shell PWA (<code>manifest.json</code> + Service Worker).</li>
   </ul>
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/aryan740/Traffic-Risk-AI/main/assets/traffic-risk-demo.gif" alt="Traffic Risk Intelligence dashboard, live weather, route map, heatmap, and Model Card demo" width="88%" />
+  </p>
 </details>
 
 ---
@@ -63,7 +70,7 @@
 
 | Area | Stack |
 | :--- | :--- |
-| **Frontend** | React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite, d3-geo |
+| **Frontend** | React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite, d3-geo, Leaflet, PWA |
 | **Backend & Data** | Supabase (Auth, PostgreSQL, Realtime), FastAPI, SQLite, MySQL |
 | **Languages & CS** | C++ (Data Structures & Algorithms), Python, SQL, C |
 | **Tooling & Deploy** | Git, GitHub, GitHub Actions, Vitest, Docker, Vercel, GitHub Pages |
