@@ -82,12 +82,12 @@
 ### Recent GitHub Activity *(auto-updated every 2 hours via GitHub Actions)*
 
 <!-- ACTIVITY:START -->
+- **Dec 31** — [briefready](https://github.com/aryan740/briefready): `fix: replace unverified header projectSummary with confirmed-only summary`
 - **Dec 31** — [Portfolio](https://github.com/aryan740/Portfolio): `chore: sync GitHub projects and activity`
 - **Dec 27** — [Traffic-Risk-AI](https://github.com/aryan740/Traffic-Risk-AI): Pushed 1 commit
 - **Dec 25** — [ship-optima](https://github.com/aryan740/ship-optima): Pushed 1 commit
 - **Dec 22** — [anikaag100/ITDesk-Pro](https://github.com/anikaag100/ITDesk-Pro): Pushed 1 commit
 - **Dec 12** — [Kanban-Project](https://github.com/aryan740/Kanban-Project): Pushed 1 commit
-- **Jan 28** — [React](https://github.com/aryan740/React): `Notes`
 <!-- ACTIVITY:END -->
 
 ---
