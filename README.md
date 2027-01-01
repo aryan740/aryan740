@@ -82,7 +82,7 @@
 ### Recent GitHub Activity *(auto-updated every 2 hours via GitHub Actions)*
 
 <!-- ACTIVITY:START -->
-- **Dec 31** — [Portfolio](https://github.com/aryan740/Portfolio): `chore: sync GitHub projects and activity`
+- **Jan 1** — [Portfolio](https://github.com/aryan740/Portfolio): `chore: sync GitHub projects and activity`
 - **Dec 31** — [briefready](https://github.com/aryan740/briefready): `fix: downgrade confirmed subjective aesthetic phrases to unclear`
 - **Dec 27** — [Traffic-Risk-AI](https://github.com/aryan740/Traffic-Risk-AI): Pushed 1 commit
 - **Dec 25** — [ship-optima](https://github.com/aryan740/ship-optima): Pushed 1 commit
